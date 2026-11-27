@@ -17,60 +17,63 @@
     {
       "id": "nube-f-huellas",
       "name": "MODELO NUBE F HUELLAS CONSOLIDATED",
-      "catalog": "tiles/annual_appearance/nube-f-huellas/catalog.json",
-      "surface_total_values": "surface_irradiation/nube-f-huellas.csv",
+      "catalog": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-huellas/catalog.json",
+      "surface_total_values": "appearance_releases/r-fb22d90edc09/surface_irradiation/nube-f-huellas.csv",
       "daily_total_shard_template": "surface_daily/nube-f-huellas/{bucket}.bin",
       "tilesets": {
-        "gradient": "tiles/annual_appearance/nube-f-huellas/gradient/tileset.json",
-        "surface": "tiles/annual_appearance/nube-f-huellas/surface/tileset.json",
-        "building": "tiles/annual_appearance/nube-f-huellas/building/tileset.json"
+        "gradient": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-huellas/gradient/tileset.json",
+        "surface": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-huellas/surface/tileset.json",
+        "building": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-huellas/building/tileset.json"
       },
-      "legend": "appearances_2026_total/MODELO_NUBE_F_HUELLAS_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
+      "legend": "appearance_releases/r-fb22d90edc09/appearances_2026_total/MODELO_NUBE_F_HUELLAS_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
       "building_count": 2091
     },
     {
       "id": "nube-f-area-construida",
       "name": "MODELO NUBE F AREA CONSTRUIDA CONSOLIDATED",
-      "catalog": "tiles/annual_appearance/nube-f-area-construida/catalog.json",
-      "surface_total_values": "surface_irradiation/nube-f-area-construida.csv",
+      "catalog": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-area-construida/catalog.json",
+      "surface_total_values": "appearance_releases/r-fb22d90edc09/surface_irradiation/nube-f-area-construida.csv",
       "daily_total_shard_template": "surface_daily/nube-f-area-construida/{bucket}.bin",
       "tilesets": {
-        "gradient": "tiles/annual_appearance/nube-f-area-construida/gradient/tileset.json",
-        "surface": "tiles/annual_appearance/nube-f-area-construida/surface/tileset.json",
-        "building": "tiles/annual_appearance/nube-f-area-construida/building/tileset.json"
+        "gradient": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-area-construida/gradient/tileset.json",
+        "surface": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-area-construida/surface/tileset.json",
+        "building": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/nube-f-area-construida/building/tileset.json"
       },
-      "legend": "appearances_2026_total/MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
+      "legend": "appearance_releases/r-fb22d90edc09/appearances_2026_total/MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
       "building_count": 394
     },
     {
       "id": "lidar-huellas",
       "name": "MODELO LIDAR HUELLAS CONSOLIDATED",
-      "catalog": "tiles/annual_appearance/lidar-huellas/catalog.json",
-      "surface_total_values": "surface_irradiation/lidar-huellas.csv",
+      "catalog": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-huellas/catalog.json",
+      "surface_total_values": "appearance_releases/r-fb22d90edc09/surface_irradiation/lidar-huellas.csv",
       "daily_total_shard_template": "surface_daily/lidar-huellas/{bucket}.bin",
       "tilesets": {
-        "gradient": "tiles/annual_appearance/lidar-huellas/gradient/tileset.json",
-        "surface": "tiles/annual_appearance/lidar-huellas/surface/tileset.json",
-        "building": "tiles/annual_appearance/lidar-huellas/building/tileset.json"
+        "gradient": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-huellas/gradient/tileset.json",
+        "surface": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-huellas/surface/tileset.json",
+        "building": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-huellas/building/tileset.json"
       },
-      "legend": "appearances_2026_total/MODELO_LIDAR_HUELLAS_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
+      "legend": "appearance_releases/r-fb22d90edc09/appearances_2026_total/MODELO_LIDAR_HUELLAS_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
       "building_count": 2080
     },
     {
       "id": "lidar-area-construida",
       "name": "MODELO LIDAR AREA CONSTRUIDA CONSOLIDATED",
-      "catalog": "tiles/annual_appearance/lidar-area-construida/catalog.json",
-      "surface_total_values": "surface_irradiation/lidar-area-construida.csv",
+      "catalog": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-area-construida/catalog.json",
+      "surface_total_values": "appearance_releases/r-fb22d90edc09/surface_irradiation/lidar-area-construida.csv",
       "daily_total_shard_template": "surface_daily/lidar-area-construida/{bucket}.bin",
       "tilesets": {
-        "gradient": "tiles/annual_appearance/lidar-area-construida/gradient/tileset.json",
-        "surface": "tiles/annual_appearance/lidar-area-construida/surface/tileset.json",
-        "building": "tiles/annual_appearance/lidar-area-construida/building/tileset.json"
+        "gradient": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-area-construida/gradient/tileset.json",
+        "surface": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-area-construida/surface/tileset.json",
+        "building": "appearance_releases/r-fb22d90edc09/tiles/annual_appearance/lidar-area-construida/building/tileset.json"
       },
-      "legend": "appearances_2026_total/MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
+      "legend": "appearance_releases/r-fb22d90edc09/appearances_2026_total/MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED_annual_total_2026_shared_range_legend.png",
       "building_count": 379
     }
   ],
+  "appearance_release_id": "r-fb22d90edc09",
+  "generation_report": "appearance_releases/r-fb22d90edc09/appearance-generation-report.json",
+  "building_id_crosswalk": "appearance_releases/r-fb22d90edc09/building-id-crosswalk.json",
   "surface_total_value_schema": {
     "component": "total",
     "units": "kWh/m\u00b2/year",
@@ -99,5 +102,11 @@
     "value_precision_kwh_m2": 0.001,
     "sharding": "first hexadecimal UUID nibble after the surface ID prefix"
   },
-  "building_id_crosswalk": "building-id-crosswalk.json"
+  "building_energy": {
+    "minimum": 0.0,
+    "maximum": 24378620.357103504,
+    "units": "kWh/yr",
+    "year": 2026,
+    "derivation": "Sum of source area (m\u00b2) times annual mean irradiation (kWh/m\u00b2/yr) over each building's eligible CityGML roofs and walls; the scale spans zero to the largest complete building total across the four models."
+  }
 }

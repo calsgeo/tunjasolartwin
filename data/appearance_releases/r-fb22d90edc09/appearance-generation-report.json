@@ -1,0 +1,646 @@
+{
+  "cases": [
+    {
+      "building_count": 2091,
+      "building_energy": {
+        "complete_building_count": 2091,
+        "contributing_area_m2": 1533106.4609671,
+        "contributing_surface_count": 86876,
+        "eligible_surface_count": 86876,
+        "gaps": [],
+        "incomplete_building_count": 0,
+        "max_abs_difference_kwh": 7.274933159351349e-05,
+        "reconciled_building_count": 2091
+      },
+      "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+      "expected_polygon_count": 86876,
+      "fallback_polygon_count": 0,
+      "fallback_surfaces": [],
+      "missing_sampled_totals": [],
+      "out_of_scope_value_ids": [
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_0e8bc748-b007-422e-bbe9-6685b8f98176"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_3ee50250-004c-46dc-af68-8a9fb8be0486"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_432d484a-3894-4e82-826d-fe016963f51c"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_4ccda81c-8a5a-44b8-abe0-c9c32c3680cc"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_52e00e75-8378-45c6-94c4-02696067a90d"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_5be5ec76-c126-4865-b20b-c8f31ccd2902"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_6572aa57-1f04-4254-9df4-00547dd54f2e"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_707b00b0-a736-4268-8f18-9655678b7013"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_7b91e5d8-3ab4-44a0-b671-9337bdcc7e6a"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_7e42cb5e-e99e-43f6-82d5-d35a9897ffe5"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_7e5a36e5-c197-4979-aff5-c9c00b87db1f"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_89c34ac6-a06b-4052-9502-3001203b72d3"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_968eca27-b09c-48af-af9f-00feef67b49c"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_9a668973-3541-4965-b419-a7ece8a74af5"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_ceed37d2-30f3-4de4-bd82-74cef1677689"
+        },
+        {
+          "case": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_f2bfeb06-6fbd-40e4-b6ed-547f78cd81e9"
+        }
+      ],
+      "source_citygml": "MODELO_NUBE_F_HUELLAS_CONSOLIDATED_annual_total_2026_shared_range.gml",
+      "thematic_surface_count": 86876,
+      "theme_geometry": {
+        "building": {
+          "polygon_count": 86876,
+          "tile_count": 22,
+          "unique_polygon_count": 86876
+        },
+        "gradient": {
+          "polygon_count": 86876,
+          "tile_count": 22,
+          "unique_polygon_count": 86876
+        },
+        "surface": {
+          "polygon_count": 86876,
+          "tile_count": 22,
+          "unique_polygon_count": 86876
+        }
+      },
+      "usable_uv_polygon_count": 86876
+    },
+    {
+      "building_count": 394,
+      "building_energy": {
+        "complete_building_count": 394,
+        "contributing_area_m2": 1352903.5130814395,
+        "contributing_surface_count": 98718,
+        "eligible_surface_count": 98718,
+        "gaps": [],
+        "incomplete_building_count": 0,
+        "max_abs_difference_kwh": 0.00018727406859397888,
+        "reconciled_building_count": 394
+      },
+      "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+      "expected_polygon_count": 98718,
+      "fallback_polygon_count": 0,
+      "fallback_surfaces": [],
+      "missing_sampled_totals": [],
+      "out_of_scope_value_ids": [
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_0ae58d7d-ec7f-459a-97f9-dcf51b4284ea"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_2bd82de5-8b75-4319-ae49-c5dc010efb44"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_2c7a91b7-7adf-48a0-aaa6-3ecc70ef9c24"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_48b72378-f859-455c-a0cd-8d0d1fd5350e"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_5ac3f960-9c8c-4e84-bd25-8bea5f038cfa"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_64ac3380-6812-4fe5-90f8-773d248e3752"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_79ffcde2-1b2d-4dac-86f3-42e45329bc6e"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_86476f8f-b312-4832-b16e-7fc4c892da65"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_90a28548-00a5-4151-a7c4-0993b51bef90"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_a89db4e3-1217-460e-ba5b-5abb1c6e16ab"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_cf5088c8-b898-48da-b994-13937b522b12"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_e13d9cb5-a590-4db5-9539-c7b1f5ac3e15"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_ee881296-26ff-4bad-8a73-3b1915158dd5"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_f1fbec8f-c1fd-4dea-8ead-6d6f9c65a0cc"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_f63d1704-2cca-47c5-98d8-014abd432831"
+        },
+        {
+          "case": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_fe494ab6-dc20-4e3b-88d8-a196b02dae9c"
+        }
+      ],
+      "source_citygml": "MODELO_NUBE_F_AREA_CONSTRUIDA_CONSOLIDATED_annual_total_2026_shared_range.gml",
+      "thematic_surface_count": 98718,
+      "theme_geometry": {
+        "building": {
+          "polygon_count": 98718,
+          "tile_count": 10,
+          "unique_polygon_count": 98718
+        },
+        "gradient": {
+          "polygon_count": 98718,
+          "tile_count": 10,
+          "unique_polygon_count": 98718
+        },
+        "surface": {
+          "polygon_count": 98718,
+          "tile_count": 10,
+          "unique_polygon_count": 98718
+        }
+      },
+      "usable_uv_polygon_count": 98718
+    },
+    {
+      "building_count": 2080,
+      "building_energy": {
+        "complete_building_count": 2079,
+        "contributing_area_m2": 1539116.20826387,
+        "contributing_surface_count": 66375,
+        "eligible_surface_count": 66376,
+        "gaps": [
+          {
+            "building_id": "Bldg_22f5c7ae-7b27-49ba-9e4f-107ec8f570d5",
+            "status": "missing_yearly_row",
+            "surface_id": "RoofSurface_b53be8ab-f83e-4ec3-b32e-ac6446881e4e"
+          }
+        ],
+        "incomplete_building_count": 1,
+        "max_abs_difference_kwh": 6.19164202362299e-05,
+        "reconciled_building_count": 2080
+      },
+      "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+      "expected_polygon_count": 66376,
+      "fallback_polygon_count": 5,
+      "fallback_surfaces": [
+        {
+          "building_id": "Bldg_22f5c7ae-7b27-49ba-9e4f-107ec8f570d5",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_b951b3b5-639d-4598-9fae-6f47c5924fbb",
+          "reason": "UV count 57 does not match vertex count 53",
+          "rgb": [
+            255,
+            21,
+            0
+          ],
+          "surface_id": "RoofSurface_52eaa341-d41f-4c71-a04b-b6b8eb79c12d"
+        },
+        {
+          "building_id": "Bldg_22f5c7ae-7b27-49ba-9e4f-107ec8f570d5",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_c9f2b426-298c-414e-a1b2-23bfca46ae85",
+          "reason": "no gradient texture target for polygon",
+          "rgb": [
+            190,
+            190,
+            190
+          ],
+          "surface_id": "RoofSurface_b53be8ab-f83e-4ec3-b32e-ac6446881e4e"
+        },
+        {
+          "building_id": "Bldg_adece02c-1547-4637-8114-31c57693b0ef",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_c3649fbf-69bc-4f2e-be57-036522595d14",
+          "reason": "UV count 15 does not match vertex count 12",
+          "rgb": [
+            0,
+            73,
+            255
+          ],
+          "surface_id": "RoofSurface_52ae49e9-0a59-413e-8ea9-ee99d6c5c5fe"
+        },
+        {
+          "building_id": "Bldg_dfcb14cc-20fa-4ab8-8bc2-feb24bd1774b",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_bdd1db48-be57-4fb4-96f9-3f3d84e8078e",
+          "reason": "UV count 17 does not match vertex count 10",
+          "rgb": [
+            255,
+            22,
+            0
+          ],
+          "surface_id": "RoofSurface_3f58147d-9637-473a-af68-a6672624a408"
+        },
+        {
+          "building_id": "Bldg_fe9332a1-e8bc-42aa-861e-d83cbe5f5a2d",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_5a5e7467-db70-42bd-8d41-0645f2b734b9",
+          "reason": "UV count 15 does not match vertex count 12",
+          "rgb": [
+            136,
+            0,
+            0
+          ],
+          "surface_id": "RoofSurface_80d5e61b-4c9b-4eee-8448-8e51f5462c26"
+        }
+      ],
+      "missing_sampled_totals": [
+        {
+          "building_id": "Bldg_22f5c7ae-7b27-49ba-9e4f-107ec8f570d5",
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "status": "missing_sampled_total",
+          "surface_id": "RoofSurface_b53be8ab-f83e-4ec3-b32e-ac6446881e4e"
+        }
+      ],
+      "out_of_scope_value_ids": [
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_00e1efd0-0f55-4458-bf09-97fd1e30bc6e"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_0139d7fd-4d6b-4e72-b79a-7a06cf12e2f7"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_092a4b8c-a4bc-40e2-8a10-fe1592eb6b45"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_372be489-f590-4823-abc4-747d3ffb2a42"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_38d23925-3f07-4e66-bfe3-2952c788aa2c"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_3f0eda6b-390e-4f97-a12e-1e8c8902d306"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_404a6509-2a83-4342-8176-f8f74d681015"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_6a420fec-9e1a-4fef-82af-a33b7cbf4e41"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_760c6226-1a5e-4f1b-b9e5-5e495c25249b"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_846f8def-056c-480d-8abb-1e413672fe25"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_87f9cb4b-c9a3-4cb6-ac9c-84eae2505d18"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_ae8a32cd-3967-4b9b-9e0f-2488702652c6"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_bc2f934c-4a97-4a6d-9b8e-dbf4b00ae066"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_e16db6cb-9698-4c63-aab6-beaeee6f78b2"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_e48e7fee-de10-4e2f-ba92-cc4aae95300c"
+        },
+        {
+          "case": "MODELO_LIDAR_HUELLAS_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_f6b866ed-d554-4731-94d2-8cc2c372cd1a"
+        }
+      ],
+      "source_citygml": "MODELO_LIDAR_HUELLAS_CONSOLIDATED_annual_total_2026_shared_range.gml",
+      "thematic_surface_count": 66376,
+      "theme_geometry": {
+        "building": {
+          "polygon_count": 66376,
+          "tile_count": 22,
+          "unique_polygon_count": 66376
+        },
+        "gradient": {
+          "polygon_count": 66376,
+          "tile_count": 22,
+          "unique_polygon_count": 66376
+        },
+        "surface": {
+          "polygon_count": 66376,
+          "tile_count": 22,
+          "unique_polygon_count": 66376
+        }
+      },
+      "usable_uv_polygon_count": 66371
+    },
+    {
+      "building_count": 379,
+      "building_energy": {
+        "complete_building_count": 378,
+        "contributing_area_m2": 1377305.60820208,
+        "contributing_surface_count": 70972,
+        "eligible_surface_count": 70973,
+        "gaps": [
+          {
+            "building_id": "Bldg_797a0970-a581-4823-8cb9-fc926f084683",
+            "status": "missing_yearly_row",
+            "surface_id": "RoofSurface_4a8f9877-09ee-463e-9c84-45894de9ff14"
+          }
+        ],
+        "incomplete_building_count": 1,
+        "max_abs_difference_kwh": 0.00012085586786270142,
+        "reconciled_building_count": 379
+      },
+      "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+      "expected_polygon_count": 70973,
+      "fallback_polygon_count": 6,
+      "fallback_surfaces": [
+        {
+          "building_id": "Bldg_262c5c86-7ea2-4ea0-aa40-d668d247842c",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_c39a0460-0141-4060-9cb3-dba624234059",
+          "reason": "UV count 28 does not match vertex count 23",
+          "rgb": [
+            255,
+            141,
+            0
+          ],
+          "surface_id": "RoofSurface_41f4cdbb-3ab1-443f-a2ed-7101a3ee5812"
+        },
+        {
+          "building_id": "Bldg_6d51f8e9-4902-4497-9c45-87df0407361b",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_5c81b09f-b475-4874-b742-29abf13ee4ef",
+          "reason": "UV count 27 does not match vertex count 22",
+          "rgb": [
+            158,
+            0,
+            0
+          ],
+          "surface_id": "RoofSurface_750ef0ad-4b59-4ff2-82d5-e2bdb83133c0"
+        },
+        {
+          "building_id": "Bldg_797a0970-a581-4823-8cb9-fc926f084683",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_3b2314f9-ce26-4f83-8450-292c701b599b",
+          "reason": "UV count 56 does not match vertex count 51",
+          "rgb": [
+            255,
+            20,
+            0
+          ],
+          "surface_id": "RoofSurface_3c1bf82c-c8b9-42cf-92e9-7204ee624323"
+        },
+        {
+          "building_id": "Bldg_797a0970-a581-4823-8cb9-fc926f084683",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_1644484a-c46a-42fc-807f-acb2c870e55d",
+          "reason": "no gradient texture target for polygon",
+          "rgb": [
+            190,
+            190,
+            190
+          ],
+          "surface_id": "RoofSurface_4a8f9877-09ee-463e-9c84-45894de9ff14"
+        },
+        {
+          "building_id": "Bldg_db32a9d0-1fe4-4f71-a016-7cab6557ca10",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_3ad01ac6-6875-4236-a062-a864efce9ce7",
+          "reason": "UV count 64 does not match vertex count 61",
+          "rgb": [
+            171,
+            0,
+            0
+          ],
+          "surface_id": "RoofSurface_10a8dea4-b4bb-40bb-9843-a45ee7d1b15c"
+        },
+        {
+          "building_id": "Bldg_e3afe81f-45fc-4160-8e39-8f7afd0077f6",
+          "fallback": "solid_per_surface_color",
+          "polygon_id": "Polygon_UUID_f25378cd-2f72-4067-a3c5-1b9a86a855da",
+          "reason": "UV count 15 does not match vertex count 12",
+          "rgb": [
+            0,
+            75,
+            255
+          ],
+          "surface_id": "RoofSurface_b8348db6-0d46-4534-bb51-0db125ae7e5c"
+        }
+      ],
+      "missing_sampled_totals": [
+        {
+          "building_id": "Bldg_797a0970-a581-4823-8cb9-fc926f084683",
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "status": "missing_sampled_total",
+          "surface_id": "RoofSurface_4a8f9877-09ee-463e-9c84-45894de9ff14"
+        }
+      ],
+      "out_of_scope_value_ids": [
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_124a52f3-bc9f-4961-882b-740ace712654"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_1a5c478a-93d0-44fe-949c-0721abe4ffe5"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_2c98d127-e580-4de1-b86c-4a86a829f137"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_57c7b779-6c79-4b1c-be92-58bf0822458a"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_588a1a0c-cf7d-4b2e-bc1a-3b42a73e0f1b"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_5ed91382-778b-4b93-a6e2-12602556c54d"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_84f33520-7f6b-4148-96bd-ffa828f2586e"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_8832c15b-011c-4423-a68b-270c74344d25"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_8b163758-c0dc-41a8-b8c4-b23e6b1d679b"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_9708f843-e2e5-49a4-a7a1-f90a3880fa0a"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_b9f5d466-5ec6-4712-b5a2-95a8fe0b7a30"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_cb450828-148b-4075-971d-6995ae60e31f"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_cea79c95-a316-4749-be24-5617281bafb2"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_d5785660-eb42-4c91-9a8d-7cd561f39e64"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_d7e9121a-4f73-42bc-997a-65fac606a3dc"
+        },
+        {
+          "case": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED",
+          "reason": "non-building TINRelief terrain is not included in appearance tiles",
+          "surface_id": "TINRelief_UUID_e6d26d06-f0a5-4299-a4e7-d1a9c28d5a94"
+        }
+      ],
+      "source_citygml": "MODELO_LIDAR_AREA_CONSTRUIDA_CONSOLIDATED_annual_total_2026_shared_range.gml",
+      "thematic_surface_count": 70973,
+      "theme_geometry": {
+        "building": {
+          "polygon_count": 70973,
+          "tile_count": 10,
+          "unique_polygon_count": 70973
+        },
+        "gradient": {
+          "polygon_count": 70973,
+          "tile_count": 10,
+          "unique_polygon_count": 70973
+        },
+        "surface": {
+          "polygon_count": 70973,
+          "tile_count": 10,
+          "unique_polygon_count": 70973
+        }
+      },
+      "usable_uv_polygon_count": 70967
+    }
+  ],
+  "schema_version": 1,
+  "year": 2026
+}

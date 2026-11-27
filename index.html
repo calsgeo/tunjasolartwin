@@ -5,20 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Explore and compare annual solar irradiation across Tunja building scenarios." />
     <title>Tunja Solar Digital Twin</title>
-    <script type="module" crossorigin src="./assets/index-Bg0w1_7n.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bbcdyjra.css">
+    <script type="module" crossorigin src="./assets/index-DUpbVEK9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-IBTk8188.css">
   </head>
   <body>
     <div id="app">
       <header class="topbar">
         <div class="brand"><span class="brand-mark">☀</span><div><strong>Tunja Solar Twin</strong><small>Building irradiation explorer</small></div></div>
-        <div class="metric-pill"><span class="status-dot"></span><span id="dataset-status">Loading study data…</span></div>
+        <div class="metric-pill"><span class="status-dot"></span><span id="dataset-status">Loading study data…</span><button type="button" id="change-user" class="hidden">Change user</button></div>
       </header>
       <main class="workspace">
         <section class="map-panel" aria-label="3D map">
           <div id="cesiumContainer"></div>
           <div class="map-toolbar">
-          <label>Displayed scenario<select id="scenario-select" disabled></select></label>
+          <label class="hidden">Model<select id="model-select"></select></label>
+          <label>Scenario<select id="scenario-select" disabled></select></label>
           <label>Colour by<select id="colour-mode" disabled><option value="scenario">Annual irradiation</option><option value="difference">Difference from reference</option><option value="surface">Suitable surfaces</option></select></label>
             <label id="reference-wrap" class="hidden">Reference<select id="reference-select" disabled></select></label>
           </div>
@@ -30,6 +31,7 @@
                 <label>Longitude<input id="sun-longitude" type="number" min="-180" max="180" step="0.0001" value="-73.3678" /></label>
               </div>
               <label class="sun-date-label">Date<input id="sun-date" type="date" /></label>
+              <label id="seasonal-day-label" class="hidden">Seasonal day in Tunja<select id="seasonal-day"></select></label>
               <label class="sun-hour-label">Local solar time <output id="sun-hour-label">12:00</output></label>
               <input id="sun-hour" class="sun-hour-slider" type="range" min="4" max="20" step="0.25" value="12" aria-label="Local solar time" />
               <div class="sun-readout"><span>Azimuth <strong id="sun-azimuth">—</strong></span><span>Elevation <strong id="sun-elevation">—</strong></span></div>
@@ -38,10 +40,20 @@
             </div>
           </details>
           <div class="layer-control"><span class="control-title">Layers</span><label><input id="buildings-toggle" type="checkbox" checked /> Buildings</label><label><input id="terrain-toggle" type="checkbox" checked /> DTM</label><label class="basemap-label">Basemap<select id="basemap-select" disabled><option value="ortophoto">Ortophoto</option><option value="opentopo">OpenTopoMap</option></select></label><button id="north-up" class="north-up-button" type="button" title="Rotate the current view so north is up">↑ North up</button></div>
-          <div class="legend" id="legend"><span>Annual irradiation</span><div class="legend-gradient"></div><div class="legend-labels"><span id="legend-min">—</span><span id="legend-mid"></span><span id="legend-max">—</span></div><img id="appearance-legend-image" class="hidden" alt="Annual total irradiation colour scale" /></div>
+          <div class="legend" id="legend"><span>Annual irradiation</span><div class="legend-gradient"></div><div id="legend-unavailable" class="hidden"><span class="appearance-swatch legend-neutral-swatch"></span>No energy value · coverage gap</div><div class="legend-labels"><span id="legend-min">—</span><span id="legend-mid"></span><span id="legend-max">—</span></div><img id="appearance-legend-image" class="hidden" alt="Annual total irradiation colour scale" /></div>
           <div class="map-credit" id="map-credit">Tunja orthophoto</div>
         </section>
         <aside class="details-panel" aria-live="polite">
+          <nav class="viewer-help" aria-label="Viewer information">
+            <button id="open-guide" type="button" aria-haspopup="dialog">Guide</button>
+            <button id="open-about" type="button" aria-haspopup="dialog">About</button>
+          </nav>
+          <form id="address-form" class="address-form hidden">
+            <label for="address-query">Find an address or place in Tunja</label>
+            <div><input id="address-query" type="search" maxlength="160" required placeholder="e.g. Carrera 11 #20-59, museo, Hotel Hunza"><button type="submit">Search</button></div>
+            <small>Local places and Nominatim · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></small>
+            <p id="address-status" role="status"></p><div id="address-results"></div>
+          </form>
           <div id="welcome" class="welcome"><div class="sun-large">☀</div><h1>Explore solar potential</h1><p>Choose a building in the 3D scene to compare annual irradiation and SolarPotential surface orientations across the four model scenarios.</p><div class="welcome-note"><strong>About the values</strong><span>Building values, surface areas, and orientation values come from SolarPotential data in kWh/m²/year.</span></div></div>
           <div id="building-details" class="hidden"></div>
           <div id="error-panel" class="error-panel hidden"></div>
@@ -49,8 +61,24 @@
       </main>
     </div>
     <div id="role-gate" class="role-gate" role="dialog" aria-modal="true" aria-labelledby="role-title">
-      <div class="role-card"><span class="eyebrow">Tunja Solar Twin</span><h1 id="role-title">Who will use the model?</h1><p>Choose a view to continue. No account or password is needed.</p><div class="role-options"><button type="button" data-role="general"><strong>General</strong><span>Public model and one scenario</span></button><button type="button" data-role="owner"><strong>Owner</strong><span>Owner model and one scenario</span></button><button type="button" data-role="researcher"><strong>Researcher</strong><span>All models and values</span></button></div></div>
+      <div class="role-card"><span class="eyebrow">Tunja Solar Twin</span><h1 id="role-title">Who will use the model?</h1><p>Choose a view to continue. No account or password is needed.</p><div class="role-options"><button type="button" disabled data-role="general"><strong>General</strong><span>Public model and one scenario</span></button><button type="button" disabled data-role="owner"><strong>Owner</strong><span>Owner model and one scenario</span></button><button type="button" disabled data-role="researcher"><strong>Researcher</strong><span>All models and values</span></button></div></div>
     </div>
-    <dialog id="plot-dialog" class="plot-dialog"><div class="plot-dialog-head"><strong>Daily total irradiation · 2026</strong><div><button id="save-plot" type="button">Save image</button><button id="close-plot" type="button" aria-label="Close enlarged chart">Close</button></div></div><div id="plot-dialog-content"></div></dialog>
+    <dialog id="guide-dialog" class="info-dialog" aria-labelledby="guide-title">
+      <h2 id="guide-title"></h2><p id="guide-intro"></p><ol id="guide-steps"></ol>
+      <form method="dialog"><button autofocus>Explore the map</button></form>
+    </dialog>
+    <dialog id="about-dialog" class="info-dialog" aria-labelledby="about-title">
+      <h2 id="about-title">About Tunja Solar Twin</h2>
+      <p>Explore how building reconstruction affects solar estimates in Tunja, Colombia.</p>
+      <h3>Building reconstruction study</h3>
+      <p>Gizela Guzmán Lugo, Iván Lizarazo Salcedo, and Camilo León-Sánchez (2026).
+        <cite>Critical factors in 3D model reconstruction using the Roofer algorithm: an analysis of geometric and topological consistency in mountainous cities</cite>.
+        ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XII-4/W2-2026, 57–64.</p>
+      <p><a href="https://doi.org/10.5194/isprs-annals-XII-4-W2-2026-57-2026" target="_blank" rel="noopener noreferrer">Read the published paper</a></p>
+      <h3>Extended manuscript</h3>
+      <p><cite>3D Building Reconstruction and Solar Potential Assessment for Urban Digital Twins in Mountainous Cities</cite> extends the study to solar assessment and the interactive viewer.</p>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
+    <dialog id="plot-dialog" class="plot-dialog"><div class="plot-dialog-head"><strong>Daily total irradiation · 2026</strong><div><button id="save-plot" type="button">Save image</button><button id="close-plot" type="button" aria-label="Close enlarged chart">Close</button></div></div><div id="plot-dialog-content"></div></dialog>
   </body>
 </html>
