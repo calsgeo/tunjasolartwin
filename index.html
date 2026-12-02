@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Explore and compare annual solar irradiation across Tunja building scenarios." />
     <title>Tunja Solar Digital Twin</title>
-    <script type="module" crossorigin src="./assets/index-DUpbVEK9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-IBTk8188.css">
+    <script type="module" crossorigin src="./assets/index-CQQq7rmF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DTnr_InK.css">
   </head>
   <body>
     <div id="app">
@@ -22,6 +22,7 @@
           <label>Scenario<select id="scenario-select" disabled></select></label>
           <label>Colour by<select id="colour-mode" disabled><option value="scenario">Annual irradiation</option><option value="difference">Difference from reference</option><option value="surface">Suitable surfaces</option></select></label>
             <label id="reference-wrap" class="hidden">Reference<select id="reference-select" disabled></select></label>
+          <button id="north-up" class="map-compass" type="button" title="Rotate the current view so north is up" aria-label="Rotate the view so north is up"><svg id="north-arrow" class="north-arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5 L13.6 16.5 L10 13.8 L6.4 16.5 Z" fill="#d64545"/><path d="M10 18.5 L13.6 16.5 L10 13.8 L6.4 16.5 Z" fill="#7d8a83"/><circle cx="10" cy="10" r="1.2" fill="#344b3d"/></svg></button>
           </div>
           <details class="sun-control">
             <summary><span>☀ Sun &amp; shadows</span><output id="sun-summary">12:00 · —°</output></summary>
@@ -39,7 +40,7 @@
               <p>Location uses decimal degrees. Time is local solar time.</p>
             </div>
           </details>
-          <div class="layer-control"><span class="control-title">Layers</span><label><input id="buildings-toggle" type="checkbox" checked /> Buildings</label><label><input id="terrain-toggle" type="checkbox" checked /> DTM</label><label class="basemap-label">Basemap<select id="basemap-select" disabled><option value="ortophoto">Ortophoto</option><option value="opentopo">OpenTopoMap</option></select></label><button id="north-up" class="north-up-button" type="button" title="Rotate the current view so north is up">↑ North up</button></div>
+          <div class="layer-control"><span class="control-title">Layers</span><label><input id="buildings-toggle" type="checkbox" checked /> Buildings</label><label><input id="terrain-toggle" type="checkbox" checked /> DTM</label><label class="basemap-label">Basemap<select id="basemap-select" disabled><option value="ortophoto">Ortophoto</option><option value="opentopo">OpenTopoMap</option></select></label></div>
           <div class="legend" id="legend"><span>Annual irradiation</span><div class="legend-gradient"></div><div id="legend-unavailable" class="hidden"><span class="appearance-swatch legend-neutral-swatch"></span>No energy value · coverage gap</div><div class="legend-labels"><span id="legend-min">—</span><span id="legend-mid"></span><span id="legend-max">—</span></div><img id="appearance-legend-image" class="hidden" alt="Annual total irradiation colour scale" /></div>
           <div class="map-credit" id="map-credit">Tunja orthophoto</div>
         </section>
