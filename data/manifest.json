@@ -34,9 +34,9 @@
     "surface_results": {
       "no_scenario": {
         "building_count": 379,
-        "geometry_surfaces": 70970,
+        "geometry_surfaces": 70973,
         "filled_hole_polygons": 43,
-        "repaired_ring_polygons": 5
+        "repaired_ring_polygons": 0
       }
     },
     "horizontal_crs": "EPSG:3116",
